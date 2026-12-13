@@ -5,19 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaohe
-  server: bb9d9.lumariqis.com
+  server: 77.83.247.149
   port: 443
   udp: true
   type: vless
-  uuid: a4e93c23-e45d-47e4-92a9-63cf3ebd4590
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: lvvYhaqMTSsjGM3LhVVATzVKtBjvnxxQXLFJ2zJmFWs
-    short-id: 0a4e2c80
-  servername: bb9d9.lumariqis.com
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  server: 168.113.193.245
+  port: 18444
+  udp: true
+  type: vless
+  uuid: 13e7cd2e-bffd-417e-a517-f843520ee675
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KI9eMCHtRnC7QCFq1ITYHeV4dw3jAa-u_2Yi9uI-dTI
+  servername: fi01.importmsk.org
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
   server: 45.15.165.61
   port: 443
   udp: true
@@ -29,7 +41,20 @@ proxies:
     public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
     short-id: 2d68a3ea032368b8
   servername: fi.nepulsed.org
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  server: f0d6a8t.fi10.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 51413ff2-53af-4354-9423-e6e375168439
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
+    short-id: e4df9a46ae4246b7
+  servername: f0d6a8t.fi10.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +62,8 @@ proxy-groups:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +71,7 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
 rules:
 - MATCH,PROXIES
